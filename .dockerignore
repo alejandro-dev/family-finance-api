@@ -1,0 +1,13 @@
+target
+.git
+.github
+.vscode
+.idea
+.settings
+.classpath
+.project
+.ipynb_checkpoints
+*.iml
+*.log
+*.swp
+extract_dataset.ipynb
